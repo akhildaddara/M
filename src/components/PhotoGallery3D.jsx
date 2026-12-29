@@ -3,9 +3,11 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { X, ChevronLeft, ChevronRight, Heart } from 'lucide-react';
 import { DoodleHeart, DoodleSparkles, DoodleUnderline } from './DoodleArt';
 
+const BASE = import.meta.env.BASE_URL;
+
 const MEMORIES = [
   {
-    src: '/photos/photo1.jpeg',
+    src: `${BASE}photos/photo1.jpeg`,
     title: 'Peace Next to You',
     caption: 'Even when the whole world feels too heavy, lying right next to you feels like home.',
     tag: 'my safe place',
@@ -13,7 +15,7 @@ const MEMORIES = [
     tapeColor: 'bg-rose-300/70',
   },
   {
-    src: '/photos/photo2.jpeg',
+    src: `${BASE}photos/photo2.jpeg`,
     title: 'My Shoulder Is Always Yours',
     caption: 'No matter how bumpy the ride gets, you will always have my shoulder to rest your head on.',
     tag: 'always on your team',
@@ -21,7 +23,7 @@ const MEMORIES = [
     tapeColor: 'bg-amber-300/70',
   },
   {
-    src: '/photos/photo3.jpeg',
+    src: `${BASE}photos/photo3.jpeg`,
     title: 'You Are Pure Light',
     caption: 'Look at yourself through my eyes for one second — you have no idea how much warmth you bring into my life.',
     tag: 'my favorite person',
@@ -29,7 +31,7 @@ const MEMORIES = [
     tapeColor: 'bg-emerald-300/60',
   },
   {
-    src: '/photos/photo4.jpeg',
+    src: `${BASE}photos/photo4.jpeg`,
     title: 'Never Letting Go',
     caption: 'On the days you doubt yourself the most, remember I am holding you this tight and cheering for you.',
     tag: 'forever & always',

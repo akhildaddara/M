@@ -38,7 +38,7 @@ export function useMullaAudio() {
 
   useEffect(() => {
     const START_TIME = 38;
-    const audio = new Audio('/audio/mulla.mp3');
+    const audio = new Audio(`${import.meta.env.BASE_URL}audio/mulla.mp3`);
     audio.volume = volume;
     audio.preload = 'auto';
     audioRef.current = audio;
